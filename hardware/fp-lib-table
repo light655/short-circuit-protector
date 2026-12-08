@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "terminal")(type "KiCad")(uri "${KIPRJMOD}/terminal.pretty")(options "")(descr ""))
+)

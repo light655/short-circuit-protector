@@ -1,0 +1,19 @@
+# Private notes, raw photos, working files (not part of the public repo)
+private/
+
+# KiCad
+*.bak
+*-backups/
+**/production/backups/
+*.lck
+fp-info-cache
+*.kicad_prl
+_autosave-*
+
+# LibreOffice
+.~lock.*#
+
+# R / Python
+.Rhistory
+.RData
+__pycache__/

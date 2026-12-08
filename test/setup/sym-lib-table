@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "eFuse_testing")(type "KiCad")(uri "${KIPRJMOD}/eFuse_testing.kicad_sym")(options "")(descr ""))
+)
