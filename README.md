@@ -2,6 +2,8 @@
 
 Goes between a 3–5 V supply and your project, and cuts the power on a short circuit or overload. Set the trip current with a potentiometer and reset with a push button.
 
+Product page: <https://light655.github.io/Product/short-circuit-protector.html>
+
 Current hardware: **Rev 1.1**. See [CHANGELOG.md](CHANGELOG.md) for revision history.
 
 ![Typical application of the protector module](docs/images/fig_typical_application.png)
