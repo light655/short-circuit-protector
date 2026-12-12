@@ -76,4 +76,6 @@ These limits are calculated, not measured on the module. See the [datasheet](doc
 | Test scripts ([test/](test)) | [MIT](test/LICENSE) |
 | Documentation and images ([docs/](docs)) | [CC BY 4.0](docs/LICENSE) |
 
+Figure 2 (current-limit threshold graph) in datasheet versions 1.1.1 and earlier, including those in [docs/archive](docs/archive), is taken from the Texas Instruments TPS25200 datasheet. It is © Texas Instruments and is not covered by CC BY 4.0.
+
 Copyright © 2025–2026 Chen, Liang-Yu.
